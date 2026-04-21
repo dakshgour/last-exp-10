@@ -1,8 +1,8 @@
 Student Details
 
-Name: Anshul Sharma
+Name: Daksh Gour
 
-UID: 24BDA70368
+UID: 24IBD70012
 
 Group: 24BDS-3(B)
 
